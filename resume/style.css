@@ -1,0 +1,20 @@
+html { background-color: antiquewhite;
+    
+
+}
+h1 {
+    color: rgb(246, 22, 82);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 50px;
+    background-color: aqua;
+}
+img {
+    image-orientation: inherit;
+}
+h2 { background-color: khaki;
+    font-size: 30px;
+
+}
+h3 {
+    color:palevioletred;
+}
